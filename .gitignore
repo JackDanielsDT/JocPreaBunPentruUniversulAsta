@@ -1,0 +1,62 @@
+```
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio Code
+.vscode/
+
+# Visual Studio
+*.user
+*.userosscache
+*.suo
+*.csproj.user
+*.vbproj.user
+*.fsproj.user
+*.userprefs
+
+# MSBuild
+*.VC.db
+*.VC.VC.opendb
+
+# NuGet
+packages/
+[Pa]ackages/
+*.nupkg
+NuGet.Config
+nuget.exe
+
+# Security
+*.key
+*.cert
+*.pfx
+*.p12
+
+# Environment
+.env
+.env.local
+*.env*
+!.env.example
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+Icon?
+```
